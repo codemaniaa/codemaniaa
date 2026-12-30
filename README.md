@@ -1,29 +1,56 @@
+<div align="center">
+
 # Ali Hassan
 
-I’m a full-stack developer studying computer science at COMSATS University Islamabad, Sahiwal Campus. I work with React, Python, Django and PostgreSQL.
-
-I like problems where a small rule has to hold across a whole application. An order should have the same total on every screen. A teacher should never be booked into two classrooms at once.
+### Software Developer
 
 [Portfolio](https://portfolio-alee-hassan.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ali-hassan-84920022b/)
 
-## Selected projects
+</div>
 
-### [AgriCare](https://github.com/codemaniaa/AgriCare) · Agricultural marketplace
+---
 
-I worked with Ahmer Bilal Mustafa on a marketplace for farmers and buyers. My focus was product design and the steps people take to list produce, bid and follow an order through delivery.
+## About Me
 
-One test I like in this project sends eight purchase requests for the last three units. It checks that exactly three orders succeed and that the remaining stock is zero.
+I develop web and mobile applications, ERP systems, and automation tools.
 
-[Concurrency tests](https://github.com/codemaniaa/AgriCare/blob/main/backend/agricare/tests/test_concurrency.py) · [Auction service](https://github.com/codemaniaa/AgriCare/blob/main/backend/agricare/apps/auctions/services.py) · [Member dashboard](https://github.com/codemaniaa/AgriCare/blob/main/frontend/src/pages/DashboardPage.jsx)
+Most of my work involves React, Next.js, React Native, and Django. I work on both the frontend and backend, including database design, API development, and integrations.
 
-### [Janoshi](https://github.com/codemaniaa/Janoshi-Restaurant-Dashboard) · Restaurant dashboard
+I particularly enjoy the problem-solving side of software development, whether that's designing a system from scratch, simplifying an existing workflow, or figuring out why something isn't working as expected.
 
-In this React prototype, creating an order reserves a table and deducts ingredients from stock. The order form, receipt and payment record share one pricing function, so a discount changes all three totals consistently.
+## Tech Stack
 
-[Order and inventory logic](https://github.com/codemaniaa/Janoshi-Restaurant-Dashboard/blob/main/src/contexts/RestaurantContext.jsx) · [Pricing tests](https://github.com/codemaniaa/Janoshi-Restaurant-Dashboard/blob/main/src/utils/pricing.test.js)
+#### Languages
 
-### [Timetable generator](https://github.com/codemaniaa/ai-timetable-project) · Python
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
-I used a genetic algorithm to schedule 80 classes across five rooms. If any constraints remain unresolved, the program leaves the previous HTML timetable untouched.
+#### Frontend & Mobile
 
-[Scheduling algorithm](https://github.com/codemaniaa/ai-timetable-project/blob/main/timetableGA.py) · [Regression tests](https://github.com/codemaniaa/ai-timetable-project/blob/main/test_timetable.py)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+
+#### Backend & Databases
+
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+#### Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+
+## Areas of Interest
+
+- System Design & Software Architecture
+- Data Structures & Algorithms
+- Business Process Automation
+- CI/CD Pipelines & Deployment
