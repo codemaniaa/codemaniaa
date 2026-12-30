@@ -1,6 +1,8 @@
 # Ali Hassan
 
-I build web applications with React and Django. My latest work on AgriCare gives buyers and sellers a way to track orders and helps administrators investigate payment and delivery issues.
+I’m a full-stack developer studying computer science at COMSATS University Islamabad, Sahiwal Campus. I work with React, Python, Django and PostgreSQL.
+
+I like problems where a small rule has to hold across a whole application. An order should have the same total on every screen. A teacher should never be booked into two classrooms at once.
 
 [Portfolio](https://portfolio-alee-hassan.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ali-hassan-84920022b/)
 
@@ -8,20 +10,20 @@ I build web applications with React and Django. My latest work on AgriCare gives
 
 ### [AgriCare](https://github.com/codemaniaa/AgriCare) · Agricultural marketplace
 
-What happens when eight buyers try to order the last three units of a listing?
+I worked with Ahmer Bilal Mustafa on a marketplace for farmers and buyers. My focus was product design and the steps people take to list produce, bid and follow an order through delivery.
 
-One of the PostgreSQL tests sends all eight requests at once. It checks that exactly three orders succeed and that the remaining stock is zero. The same suite covers simultaneous bids and duplicate chat rooms.
+One test I like in this project sends eight purchase requests for the last three units. It checks that exactly three orders succeed and that the remaining stock is zero.
 
 [Concurrency tests](https://github.com/codemaniaa/AgriCare/blob/main/backend/agricare/tests/test_concurrency.py) · [Auction service](https://github.com/codemaniaa/AgriCare/blob/main/backend/agricare/apps/auctions/services.py) · [Member dashboard](https://github.com/codemaniaa/AgriCare/blob/main/frontend/src/pages/DashboardPage.jsx)
 
 ### [Janoshi](https://github.com/codemaniaa/Janoshi-Restaurant-Dashboard) · Restaurant dashboard
 
-A React prototype for managing a restaurant shift. It uses sample data to show how orders affect ingredient stock, table availability and sales reports.
+In this React prototype, creating an order reserves a table and deducts ingredients from stock. The order form, receipt and payment record share one pricing function, so a discount changes all three totals consistently.
 
-[Order and inventory logic](https://github.com/codemaniaa/Janoshi-Restaurant-Dashboard/blob/main/src/contexts/RestaurantContext.jsx)
+[Order and inventory logic](https://github.com/codemaniaa/Janoshi-Restaurant-Dashboard/blob/main/src/contexts/RestaurantContext.jsx) · [Pricing tests](https://github.com/codemaniaa/Janoshi-Restaurant-Dashboard/blob/main/src/utils/pricing.test.js)
 
 ### [Timetable generator](https://github.com/codemaniaa/ai-timetable-project) · Python
 
-I used a genetic algorithm to schedule 80 classes across five rooms. It penalizes clashes between teachers, rooms and sections, then exports a weekly timetable as HTML.
+I used a genetic algorithm to schedule 80 classes across five rooms. If any constraints remain unresolved, the program leaves the previous HTML timetable untouched.
 
-[Read the scheduling algorithm](https://github.com/codemaniaa/ai-timetable-project/blob/main/timetableGA.py)
+[Scheduling algorithm](https://github.com/codemaniaa/ai-timetable-project/blob/main/timetableGA.py) · [Regression tests](https://github.com/codemaniaa/ai-timetable-project/blob/main/test_timetable.py)
